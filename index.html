@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MQ Games — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for MQ Games mobile applications. Learn how we collect, use, and protect your information." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f1c2e;
+      --ink-soft: #334155;
+      --muted: #5b6b7c;
+      --paper: #f3f7fb;
+      --panel: rgba(255, 255, 255, 0.72);
+      --line: rgba(15, 28, 46, 0.1);
+      --accent: #0f766e;
+      --accent-deep: #115e59;
+      --glow: #5eead4;
+      --max: 46rem;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Source Serif 4", Georgia, serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(94, 234, 212, 0.28), transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, rgba(56, 189, 248, 0.18), transparent 50%),
+        linear-gradient(180deg, #e8f1f7 0%, var(--paper) 35%, #eef4f8 100%);
+      min-height: 100vh;
+      line-height: 1.7;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(15, 28, 46, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(15, 28, 46, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.45), transparent 70%);
+      z-index: 0;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      width: min(100% - 2rem, 58rem);
+      margin: 0 auto;
+      padding: 2.5rem 0 4rem;
+    }
+
+    header {
+      margin-bottom: 2.5rem;
+      animation: rise 0.8s ease both;
+    }
+
+    .brand {
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: clamp(2.4rem, 6vw, 3.6rem);
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .lede {
+      margin-top: 0.85rem;
+      max-width: 36rem;
+      color: var(--ink-soft);
+      font-size: 1.05rem;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin-top: 1.25rem;
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .meta a {
+      color: var(--accent-deep);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(15, 118, 110, 0.35);
+    }
+
+    .meta a:hover {
+      color: var(--accent);
+    }
+
+    nav {
+      position: sticky;
+      top: 0.75rem;
+      z-index: 5;
+      margin-bottom: 1.75rem;
+      animation: rise 0.8s ease 0.08s both;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0.65rem;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    nav a {
+      display: inline-block;
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--ink-soft);
+      text-decoration: none;
+      padding: 0.45rem 0.7rem;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-deep);
+      background: rgba(15, 118, 110, 0.08);
+    }
+
+    main {
+      display: grid;
+      gap: 1rem;
+    }
+
+    section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: clamp(1.25rem, 3vw, 1.75rem);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      animation: rise 0.7s ease both;
+    }
+
+    section:nth-of-type(1) { animation-delay: 0.12s; }
+    section:nth-of-type(2) { animation-delay: 0.16s; }
+    section:nth-of-type(3) { animation-delay: 0.2s; }
+    section:nth-of-type(4) { animation-delay: 0.24s; }
+    section:nth-of-type(5) { animation-delay: 0.28s; }
+    section:nth-of-type(6) { animation-delay: 0.32s; }
+    section:nth-of-type(7) { animation-delay: 0.36s; }
+    section:nth-of-type(8) { animation-delay: 0.4s; }
+    section:nth-of-type(9) { animation-delay: 0.44s; }
+    section:nth-of-type(10) { animation-delay: 0.48s; }
+
+    h2 {
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      font-size: clamp(1.2rem, 2.5vw, 1.45rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.85rem;
+      color: var(--ink);
+    }
+
+    h3 {
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 1.25rem 0 0.5rem;
+      color: var(--ink);
+    }
+
+    p + p {
+      margin-top: 0.85rem;
+    }
+
+    p, li {
+      color: var(--ink-soft);
+      font-size: 1.02rem;
+    }
+
+    ul {
+      margin: 0.75rem 0 0 1.15rem;
+    }
+
+    li + li {
+      margin-top: 0.35rem;
+    }
+
+    a {
+      color: var(--accent-deep);
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    .partners {
+      display: grid;
+      gap: 0.65rem;
+      margin-top: 0.85rem;
+    }
+
+    .partners a {
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      padding: 0.7rem 0.85rem;
+      background: rgba(15, 118, 110, 0.06);
+      border: 1px solid rgba(15, 118, 110, 0.12);
+      color: var(--accent-deep);
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .partners a:hover {
+      background: rgba(15, 118, 110, 0.12);
+      transform: translateY(-1px);
+    }
+
+    .contact-box {
+      margin-top: 1rem;
+      padding: 1rem 1.1rem;
+      border-left: 3px solid var(--accent);
+      background: rgba(94, 234, 212, 0.12);
+    }
+
+    .contact-box a {
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .partner-block {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .partner-block:first-of-type {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      font-family: "Bricolage Grotesque", system-ui, sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+      animation: rise 0.7s ease 0.5s both;
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">MQ <span>Games</span></div>
+      <p class="lede">
+        Privacy Policy for our free mobile apps. This page explains how we collect, use, and share information when you use our Service.
+      </p>
+      <div class="meta">
+        <span>Last updated: December 3, 2026</span>
+        <a href="mailto:mustafabutt3000@gmail.com">mustafabutt3000@gmail.com</a>
+      </div>
+    </header>
+
+    <nav aria-label="Privacy policy sections">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#log-data">Log Data</a></li>
+        <li><a href="#providers">Providers</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#deletion">Data Deletion</a></li>
+        <li><a href="#changes">Changes</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="overview">
+        <h2>Overview</h2>
+        <p>
+          This Service is provided by MQ Games at no cost and is intended for use as is.
+          This page informs visitors about our policies regarding the collection, use, and disclosure of Personal Information if anyone decides to use our Service.
+        </p>
+        <p>
+          If you choose to use our Service, you agree to the collection and use of information in relation to this policy.
+          The Personal Information that we collect is used for providing and improving the Service.
+          We will never sell your information, and will not use or share your information with anyone except as described in this Privacy Policy.
+        </p>
+        <p>
+          The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions.
+        </p>
+      </section>
+
+      <section id="collection">
+        <h2>Information Collection and Use</h2>
+        <p>
+          For a better experience while using our Service, we may require you to provide certain personally identifiable information, including but not limited to IDFA.
+          The information that we request will be retained by us and used as described in this privacy policy.
+        </p>
+        <p>
+          The app does use third-party services that may collect information used to identify you.
+        </p>
+        <p>Privacy policies of third-party service providers used by the app:</p>
+        <div class="partners">
+          <a href="https://facebook.com/about/privacy" target="_blank" rel="noopener noreferrer">Facebook Privacy Policy</a>
+          <a href="https://gameanalytics.com/privacy" target="_blank" rel="noopener noreferrer">GameAnalytics Privacy Policy</a>
+          <a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer">Adjust Privacy Policy</a>
+          <a href="https://www.voodoo.io/" target="_blank" rel="noopener noreferrer">Voodoo</a>
+        </div>
+      </section>
+
+      <section id="log-data">
+        <h2>Log Data</h2>
+        <p>
+          Whenever you use our Service, in case of an error in the app we collect data and information (through third-party products) on your phone called Log Data.
+          This Log Data may include information such as your device Internet Protocol (“IP”) address, device model, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+        </p>
+      </section>
+
+      <section id="providers">
+        <h2>Service Providers</h2>
+        <p>We may employ third-party companies and individuals for the following reasons:</p>
+        <ul>
+          <li>To facilitate our Service</li>
+          <li>To provide the Service on our behalf</li>
+          <li>To perform Service-related services</li>
+          <li>To assist us in analyzing how our Service is used</li>
+        </ul>
+        <p>
+          These third parties have access to your Personal Information in order to perform the tasks assigned to them on our behalf.
+          They are obligated not to disclose or use the information for any other purpose.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>Security</h2>
+        <p>
+          We value your trust in providing us your Personal Information and strive to use commercially acceptable means of protecting it.
+          No method of transmission over the internet, or method of electronic storage, is 100% secure and reliable, and we cannot guarantee its absolute security.
+        </p>
+      </section>
+
+      <section id="links">
+        <h2>Links to Other Sites</h2>
+        <p>
+          This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site.
+          These external sites are not operated by us. We strongly advise you to review the Privacy Policy of those websites.
+          We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>Children’s Privacy</h2>
+        <p>
+          Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.
+          If we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.
+          If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we can take the necessary actions.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>Changes to This Privacy Policy</h2>
+        <p>
+          We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes.
+          We will notify you of any changes by posting the new Privacy Policy on this page.
+          These changes are effective immediately after they are posted on this page.
+        </p>
+      </section>
+
+      <section id="deletion">
+        <h2>Request User Data Deletion</h2>
+        <p>
+          When you install and use MQ Games mobile applications, we can collect and process some of your data for different legitimate purposes.
+        </p>
+
+        <h3>Why is data collected?</h3>
+        <p>MQ Games and its third-party partners collect data:</p>
+        <ul>
+          <li>To provide you with the services you asked for</li>
+          <li>To run analytics and understand how users interact with our product and services in order to continuously improve it</li>
+        </ul>
+
+        <h3>Third-party partners</h3>
+        <p>The third-party partners that MQ Games may share data with are:</p>
+        <ul>
+          <li>GameAnalytics</li>
+          <li>Facebook Analytics</li>
+          <li>Adjust</li>
+          <li>Voodoo</li>
+        </ul>
+
+        <h3>Data deletion requests</h3>
+        <div class="contact-box">
+          <p>
+            To delete user data collected by MQ Games, please reach out to
+            <a href="mailto:mustafabutt3000@gmail.com">mustafabutt3000@gmail.com</a>.
+          </p>
+        </div>
+        <p>
+          If you also want to request deletion of data that may have been collected about you or your device by our third-party partners acting as independent data controllers, use the contacts below:
+        </p>
+
+        <div class="partner-block">
+          <h3>GameAnalytics</h3>
+          <p>Email: <a href="mailto:privacy@gameanalytics.com">privacy@gameanalytics.com</a></p>
+          <p>
+            Privacy policy:
+            <a href="https://gameanalytics.com/privacy/#6-changing-or-deleting-your-information" target="_blank" rel="noopener noreferrer">
+              Changing or deleting your information
+            </a>
+          </p>
+        </div>
+
+        <div class="partner-block">
+          <h3>Facebook Analytics</h3>
+          <p>Email: none — please refer to the privacy policy</p>
+          <p>
+            Privacy policy:
+            <a href="https://www.facebook.com/policy.php" target="_blank" rel="noopener noreferrer">facebook.com/policy.php</a>
+          </p>
+        </div>
+
+        <div class="partner-block">
+          <h3>Adjust</h3>
+          <p>Email: <a href="mailto:privacy@adjust.com">privacy@adjust.com</a></p>
+          <p>
+            Privacy policy:
+            <a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer">
+              adjust.com privacy policy
+            </a>
+          </p>
+        </div>
+
+        <div class="partner-block">
+          <h3>Voodoo</h3>
+          <p>Email: <a href="mailto:dpo@voodoo.io">dpo@voodoo.io</a></p>
+          <p>
+            Privacy policy:
+            <a href="https://www.voodoo.io" target="_blank" rel="noopener noreferrer">voodoo.io</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 MQ Games. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
